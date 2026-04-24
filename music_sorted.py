@@ -1,9 +1,10 @@
+import logging
 import os
 import shutil
-from pathlib import Path
-from mutagen._file import File as MutagenFile
 from datetime import datetime
-import logging
+from pathlib import Path
+
+from mutagen._file import File as MutagenFile
 
 # Настройка логирования
 logging.basicConfig(
